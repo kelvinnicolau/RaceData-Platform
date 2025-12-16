@@ -1,0 +1,30 @@
+{
+  "name": "racedata-backend",
+  "version": "1.0.0",
+  "description": "Backend API for RaceData Platform - Formula 1 data analysis",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "formula1",
+    "f1",
+    "racing",
+    "telemetry",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@f1api/sdk": "^1.1.0",
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
